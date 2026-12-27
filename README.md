@@ -1,0 +1,30 @@
+# Casa Smart Brașov — site nou (v2)
+
+Site static profesional, HTML/CSS/JS vanilla, fără framework și fără costuri de platformă.
+Construit local pentru aprobarea lui Gabriel. **Nu este încă publicat** — după aprobare se încarcă
+pe repo-ul original `casa-smart`, păstrând același link.
+
+## Fișiere
+- `index.html` — pagina principală completă (hero, servicii, scenarii, pachete, cum lucrăm,
+  zonă acoperită, întrebări frecvente, contact cu formular WhatsApp)
+- `assets/css/style.css` — design dark navy + accent cald (amber), responsive
+- `assets/js/main.js` — meniu mobil, animații la scroll, formular → WhatsApp precompletat
+- `assets/img/` — imagini optimizate WebP (decupate din imaginile existente, fără prețuri pe ele)
+- `previzualizare.html` — fișier autonom (467 KB) cu tot inclus, pentru previzualizare pe telefon
+
+## Reguli respectate
+- Fără prețuri afișate — peste tot „Cere ofertă personalizată" (decizia lui Gabriel, 27 dec 2026)
+- Fără recenzii, clienți, certificări sau cifre inventate
+- Telefon/WhatsApp: 0775 602 083 · Zonă: Brașov, Sânpetru, Cristian, Râșnov, Codlea, Ghimbav,
+  Hărman, Prejmer, Săcele, Bran, Moieciu
+- SEO local: title/meta/OG + schema.org LocalBusiness (doar zonă de servicii, fără adresă de domiciliu)
+
+## Previzualizare locală
+Deschide `previzualizare.html` direct în browser (telefon sau calculator) — nu are nevoie de server.
+Sau, pentru varianta de producție: `python3 -m http.server` în acest folder, apoi http://localhost:8000
+
+## După aprobarea designului (rămâne de făcut)
+1. Repo nou `casa-smart-v2` pe GitHub (în paralel, cum a cerut Gabriel)
+2. La aprobarea finală: încărcare pe repo-ul original `casa-smart`, același link
+3. Finisaje SEO: sitemap.xml, robots.txt, canonical cu domeniul real, verificare OG pe domeniul live
+4. Opțional: pagini separate pe servicii, galerie lucrări reale, recenzii reale (doar cu acordul clienților)
