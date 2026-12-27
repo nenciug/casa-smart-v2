@@ -35,3 +35,14 @@ Sau, pentru varianta de producție: `python3 -m http.server` în acest folder, a
 - „Doar montaj” rămâne pentru clienții care au deja dispozitivul, cu prețul de montaj ca preț unic al serviciului.
 - Banner: „Nu găsești dispozitivul în listă? Instalăm și configurăm orice dispozitiv smart”.
 - Excepții preț dispozitiv estimat, neverificat pe eMag: UPS casnic, automatizare piscină rezidențială.
+
+## Site multi-pagină (27 dec 2026, cererea lui Gabriel)
+- `index.html` Acasă · `dispozitive.html` catalog 66 + configurator · `servicii.html` ·
+  `cum-lucram.html` · `intrebari.html` · `contact.html`
+- Meniu comun cu tab-uri, footer comun, butoane fixe Sună/WhatsApp pe mobil.
+- Lista selectată persistă între pagini (localStorage `casaSmartCart`); butonul flotant
+  „Lista mea” apare pe toate paginile și duce la configurator.
+- SEO per pagină (title/meta proprii, termeni locali Brașov), `sitemap.xml` + `robots.txt`
+  cu domeniul de completat la publicare; canonical comentat în fiecare pagină.
+- `previzualizare.html` (1,3 MB): un singur fișier autonom cu navigare între cele 6 pagini,
+  pentru test pe telefon fără server. În producție paginile sunt fișiere separate reale.

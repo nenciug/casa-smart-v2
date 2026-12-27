@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Înlocuiește DOMENIU-DE-CONFIRMAT cu domeniul real la publicare -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://DOMENIU-DE-CONFIRMAT/index.html</loc></url>
+  <url><loc>https://DOMENIU-DE-CONFIRMAT/dispozitive.html</loc></url>
+  <url><loc>https://DOMENIU-DE-CONFIRMAT/servicii.html</loc></url>
+  <url><loc>https://DOMENIU-DE-CONFIRMAT/cum-lucram.html</loc></url>
+  <url><loc>https://DOMENIU-DE-CONFIRMAT/intrebari.html</loc></url>
+  <url><loc>https://DOMENIU-DE-CONFIRMAT/contact.html</loc></url>
+</urlset>

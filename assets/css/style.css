@@ -230,3 +230,11 @@ h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:.5rem}
 .catalog-banner{margin-top:2rem;background:#0a1628;color:#fff;border-radius:16px;padding:1.6rem;text-align:center}
 .catalog-banner h3{margin:.2rem 0 .6rem;font-size:1.4rem}
 .catalog-banner p{max-width:640px;margin:0 auto 1rem;opacity:.92}
+
+/* Multi-pagină */
+.nav a.active{color:var(--amber);font-weight:700}
+.page-hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:64px 0 48px}
+.page-hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:.3em 0}
+.center{text-align:center}
+.footer-nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:14px 0}
+a.cart-fab{text-decoration:none}
