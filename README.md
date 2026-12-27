@@ -28,3 +28,10 @@ Sau, pentru varianta de producție: `python3 -m http.server` în acest folder, a
 2. La aprobarea finală: încărcare pe repo-ul original `casa-smart`, același link
 3. Finisaje SEO: sitemap.xml, robots.txt, canonical cu domeniul real, verificare OG pe domeniul live
 4. Opțional: pagini separate pe servicii, galerie lucrări reale, recenzii reale (doar cu acordul clienților)
+
+## Catalog extins (27 dec 2026, cererea lui Gabriel)
+- 66 dispozitive/servicii în tab-ul „Toate dispozitivele smart”, pe 7 categorii.
+- Pe site apare UN SINGUR preț orientativ per produs (dispozitiv la preț mediu eMag verificat 27 dec 2026 + montaj/configurare incluse). Defalcarea dispozitiv/manoperă NU apare pe site, în modal sau în mesajul WhatsApp.
+- „Doar montaj” rămâne pentru clienții care au deja dispozitivul, cu prețul de montaj ca preț unic al serviciului.
+- Banner: „Nu găsești dispozitivul în listă? Instalăm și configurăm orice dispozitiv smart”.
+- Excepții preț dispozitiv estimat, neverificat pe eMag: UPS casnic, automatizare piscină rezidențială.
