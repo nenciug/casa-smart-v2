@@ -46,3 +46,25 @@ Sau, pentru varianta de producție: `python3 -m http.server` în acest folder, a
   cu domeniul de completat la publicare; canonical comentat în fiecare pagină.
 - `previzualizare.html` (1,3 MB): un singur fișier autonom cu navigare între cele 6 pagini,
   pentru test pe telefon fără server. În producție paginile sunt fișiere separate reale.
+
+## SEO runda 2 — căutări reale Google România (27 dec 2026)
+- Formulări exacte integrate natural în title/meta/H1/H2/FAQ/ancore interne: „termostat WiFi
+  pentru centrală”, „montaj termostat centrală Brașov”, „camere de supraveghere wireless / fără
+  fir / solar / cartelă SIM 4G”, „yală inteligentă / yală cu amprentă”, „automatizare poartă
+  culisantă”, „sonerie video inteligentă / videointerfon smart”, „priză inteligentă”,
+  „bec inteligent LED”, „detector de gaz metan”, „instalare smart home Brașov”.
+- Pagină nouă `detector-gaz-metan-brasov.html` (detector gaz metan + senzor fum/CO), cu nuanța
+  ANRE: electrovalva de pe conducta de gaz se montează doar de instalator autorizat ANRE; Casa
+  Smart instalează/configurează detectorul smart cu alertă pe telefon. Aceeași nuanță în ghidul
+  de senzori fum/gaz și în FAQ („E obligatoriu detectorul de gaz?”).
+- FAQ noi cu întrebări reale + schema FAQPage sincronizată: cât costă termostatul WiFi cu montaj,
+  merge cu centrala mea, camerele wireless au nevoie de priză, cât costă automatizarea porții
+  culisante, cât costă o casă inteligentă (basic 1.500–4.000 lei, complet 5.000–13.000 lei).
+- Ghid termostat redenumit/expandat: „Termostat WiFi vs wireless vs cu fir”.
+- Catalog: produse redenumite cu termenii căutați (prețurile neschimbate, tot preț unic fără
+  defalcare). Camerele solare/4G nu sunt în catalog — menționate doar ca montaj/configurare
+  pentru dispozitivul clientului.
+- Canonical/OG/sitemap/robots completate cu domeniul live v2
+  `https://nenciug.github.io/casa-smart-v2/` (19 pagini în sitemap). **La mutarea finală pe
+  repo-ul original `casa-smart`, înlocuiește `casa-smart-v2` cu `casa-smart` în canonical, OG,
+  JSON-LD, sitemap.xml și robots.txt** — linkul original rămâne neschimbat.

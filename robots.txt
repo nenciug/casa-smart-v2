@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /previzualizare.html
+Disallow: /casa-smart-v2/previzualizare.html
 
-# La înlocuire: înlocuiește DOMENIU-DE-CONFIRMAT cu domeniul real
-Sitemap: https://DOMENIU-DE-CONFIRMAT/sitemap.xml
+# La mutarea pe repo-ul original: inlocuieste casa-smart-v2 cu casa-smart
+Sitemap: https://nenciug.github.io/casa-smart-v2/sitemap.xml
